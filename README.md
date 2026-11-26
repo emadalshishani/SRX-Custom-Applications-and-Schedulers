@@ -33,6 +33,14 @@ The lab reuses the topology from the previous two labs.
 
 Note: the SRX clock used by the scheduler is the local clock (`Time Source: LOCAL CLOCK`), displayed in UTC. All times in this lab are UTC.
 
+## Topology
+
+The topology below illustrates the lab environment used for the custom applications, application-set, and time-based policy experiments.
+
+![SRX AddressBook-Sets & Nested-AddressBook -Advanced Policy Topology](docs/images/SRX%20AddressBook-Sets%20%26%20Nested-AddressBook%20-Advanced%20Policy%20Topology.svg)
+
+[View the topology image](docs/images/SRX%20AddressBook-Sets%20%26%20Nested-AddressBook%20-Advanced%20Policy%20Topology.svg)
+
 ## Baseline
 
 Before any change, the `internal` -> `branch` policy list was captured:
